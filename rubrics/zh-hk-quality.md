@@ -1,8 +1,10 @@
-# Rubric: zh-HK Quality
+# Rubric: zh-HK Quality (locale-quality pattern)
 
 Score term accuracy, register, naturalness, and character-set integrity for Hong Kong Traditional Chinese.
 
-**Scored independently.** A piece is not passed on average; a low Risk score blocks release.
+This is the **locale-quality** rubric for the `zh-HK` pack. Future locales follow the same pattern: one rubric (or section) per pack, anchors tied to that pack’s script, lexicon, and register rules. See `system/locales/README.md`.
+
+**Scored independently.** A piece is not passed on average; a low Risk score blocks release. When multiple target locales ship, score locale-quality **per locale**; any locale ≤ 2 blocks that locale’s release.
 
 **Scale**: 1–4.
 
@@ -15,7 +17,7 @@ Score term accuracy, register, naturalness, and character-set integrity for Hong
 
 ## How to use
 
-- Apply the locale guide (`system/locales/zh-HK.md`) and the brand’s zh-HK voice.
+- Apply the locale pack (`system/locales/zh-HK.md`) and the brand’s zh-HK voice.
 - Check pronouns against the brand’s zh-HK voice (你 / 您 policy is a brand decision).
 - Check English retention and punctuation against brand rules.
 - A line that is technically accurate but sounds Mainland or overly formal still scores low.
