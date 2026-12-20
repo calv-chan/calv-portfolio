@@ -2,6 +2,8 @@
 
 Score term accuracy, register, naturalness, and character-set integrity for Hong Kong Traditional Chinese.
 
+**Scored independently.** A piece is not passed on average; a low Risk score blocks release.
+
 **Scale**: 1–4.
 
 | Score | Anchor |
@@ -14,5 +16,6 @@ Score term accuracy, register, naturalness, and character-set integrity for Hong
 ## How to use
 
 - Apply the locale guide (`system/locales/zh-HK.md`) and the brand’s zh-HK voice.
-- Check pronouns, English retention, and punctuation against brand rules.
+- Check pronouns against the brand’s zh-HK voice (你 / 您 policy is a brand decision).
+- Check English retention and punctuation against brand rules.
 - A line that is technically accurate but sounds Mainland or overly formal still scores low.

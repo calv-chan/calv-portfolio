@@ -2,7 +2,9 @@
 
 Score how well the copy matches the active brand’s voice, tone range, and channel expectations.
 
-**Scale**: 1–4. A piece is not passed on average; use this score alongside the others.
+**Scored independently.** A piece is not passed on average; a low Risk score blocks release.
+
+**Scale**: 1–4.
 
 | Score | Anchor |
 |-------|--------|
@@ -14,5 +16,5 @@ Score how well the copy matches the active brand’s voice, tone range, and chan
 ## How to use
 
 - Read the brand’s English and zh-HK voice documents before scoring.
-- Score English and zh-HK separately if the adaptation changed the personality.
+- Score English and zh-HK separately when both exist. If either language scores 2 or below, the piece needs revision even if the other language scores higher.
 - Note specific phrases that support or undermine the score.

@@ -2,6 +2,8 @@
 
 Score comprehension, actionability, and recovery. Does the reader know what happened, what to do next, and how to recover if something goes wrong?
 
+**Scored independently.** A piece is not passed on average; a low Risk score blocks release.
+
 **Scale**: 1–4.
 
 | Score | Anchor |
@@ -16,3 +18,4 @@ Score comprehension, actionability, and recovery. Does the reader know what happ
 - Test against the job-to-be-done in the brief.
 - For disruption, rejection, or error copy, pay special attention to recovery language.
 - Buttons vs links, numbers, and empty states are in scope for this rubric.
+- Soft guarantees and implied outcomes (“we’ll do our best to get you there”) are **Risk** findings, not UX findings. Score them under Risk even when the sentence is otherwise clear.
