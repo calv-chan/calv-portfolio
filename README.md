@@ -9,9 +9,9 @@ Real company names from any private brief stay out of every file.
 ## Ten-minute reading path
 
 1. **System overview** — start in `system/` (lifecycle, brief schema, locale rules, prioritization, claims policy).
-2. **One voice** — open any brand under `brands/` (voice + guidelines + glossary + annotated strings).
+2. **One voice** — open any brand under `brands/` (voice + guidelines + glossary + annotated strings). Try `brands/lumen-route/` first.
 3. **One rubric** — look at `rubrics/` for the four anchored scorecards used in evaluation and audit.
-4. **One case** — the first fully scored case lives under `work/` (Lumen Route irregular-operations message). Link will point here once the case lands.
+4. **One case** — fully scored irregular-operations case: [`work/lumen-route-irregular-ops/`](work/lumen-route-irregular-ops/).
 
 ## How the work is structured
 
@@ -33,10 +33,8 @@ The method is reusable. The brands disagree with each other on purpose so the sa
 
 ## Sequence
 
-Every asset after this README lands as a branch + pull request.
-
-1. Spine on `main` (this README).
-2. System + three core brand packs + six skills + one scored Lumen Route case.
+1. Spine on `main` (initial README).
+2. **System + three core brand packs + six skills + one scored Lumen Route case** (this branch).
 3. Channel-depth guidelines per brand.
 4. Two additional cases (Halden + Folio Lane).
 5. Reviewer layer (how to read a case + decision log).
