@@ -1,4 +1,6 @@
-# zh-HK Locale Guide
+# Locale pack: Hong Kong Traditional Chinese (`zh-HK`)
+
+> Part of the locale-pack system. See [`README.md`](README.md) for architecture and [`_template.md`](_template.md) for the shared schema. Shared adaptation rules: [`../adaptation.md`](../adaptation.md).
 
 Hong Kong Traditional Chinese is specified once here and then applied differently per brand.
 
@@ -26,7 +28,7 @@ Each brand states its own mix in its guidelines. Do not force full Chinese if th
 
 ## Pronouns and register
 
-Pronouns are a brand decision:
+Market default allows direct address. Brands set the mix:
 
 - **Halden**: 你 is acceptable and often preferred (warm, direct).
 - **Lumen Route**: respectful without turning every line into 您. Prefer clear, calm address; use 您 only where formality is genuinely required.
@@ -47,7 +49,7 @@ Pronouns are a brand decision:
 
 ## Adaptation principles
 
-zh-HK is an adaptation pass, not a translation dump.
+zh-HK is an adaptation pass, not a translation dump (see also `system/adaptation.md`).
 
 - Restructure when English rhythm or information order does not serve the Chinese reader.
 - Record what changed, what English was kept, and any line that grew past the UI budget.
