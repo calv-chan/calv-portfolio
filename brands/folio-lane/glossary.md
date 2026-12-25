@@ -11,6 +11,6 @@
 | Employment gap | gap / career break | unemployment stigma language | 空白期 / 職涯暫停 | 失業 | Profile prompts | Neutral |
 | MPF | MPF | mandatory provident fund (spell out once if needed) | 強積金 | | HK-specific | Keep acronym |
 | Open roles | open roles / open positions | dream jobs | 職位空缺 | 職缺 | Browse | Prefer full form for HK clarity |
-| Salary | salary / expected salary | compensation package (if only base) | 薩酬 / 期望薩酬 | | Optional fields | No promises |
+| Salary | salary / expected salary | compensation package (if only base) | 薪酬 / 期望薪酬 | | Optional fields | No promises |
 
 *Starter set. Expand from drafts. Glossary change log: `work/decision-log.md`.*

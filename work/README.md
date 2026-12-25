@@ -28,7 +28,7 @@ This folder holds end-to-end cases. Each case is a judgment record, not a dump o
 |------|-------|------------------|
 | [`lumen-route-irregular-ops`](lumen-route-irregular-ops/) | Lumen Route | Disruption, connection risk, claims discipline |
 | [`halden-empty-and-push`](halden-empty-and-push/) | Halden | Empty state + push; body-aware without outcomes |
-| Folio Lane rejection | Folio Lane | Merge `feat/folio-lane-case` if not yet on main — employment status, human review forced |
+| [`folio-lane-rejection`](folio-lane-rejection/) | Folio Lane | Employment status; human review forced |
 
 ## Related system paths
 
@@ -37,4 +37,5 @@ This folder holds end-to-end cases. Each case is a judgment record, not a dump o
 - Locale packs: `system/locales/`
 - Rubrics: `rubrics/`
 - Glossary change log: [`decision-log.md`](decision-log.md)
+- Visuals: `docs/visuals/`
 - Router skill: `.cursor/skills/content-mode/`
