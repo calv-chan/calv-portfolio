@@ -6,7 +6,7 @@
 No experience added yet. Add roles to help employers understand your background. You can include gaps or career breaks with a short note if you want.
 
 **zh-HK**  
-尚未新增經驗。新增職位有助僅主了解你的背景。如有空白期或職涯暫停，也可加上簡短說明。
+尚未新增經驗。新增職位有助僱主了解你的背景。如有空白期或職涯暫停，也可加上簡短說明。
 
 **Note**  
 Optional, non-coercive; gaps treated as normal.
@@ -50,7 +50,7 @@ Limits stated; English file types retained (normal in HK UI).
 New role that matches your experience: [Title] at [Company]. View details.
 
 **zh-HK**  
-有符合你經驗的新職位空缺：［職位｝，［公司｝。查看詳情。
+有符合你經驗的新職位空缺：［職位］，［公司］。查看詳情。
 
 **Note**  
 Specific, no hype.
