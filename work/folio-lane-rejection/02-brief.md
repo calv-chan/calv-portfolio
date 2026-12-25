@@ -10,7 +10,7 @@
 | Source locale | English |
 | Target locale(s) | English, zh-HK |
 | Character / length budget | In-app ~2 short sentences; buttons 1–4 words; email short paragraph |
-| Locked terms | not selected / 未獲選; profile / 檔案; open roles / 職缺 |
+| Locked terms | not selected / 未獲選; profile / 檔案; open roles / 職位空缺 |
 | Claims that must not be invented | Guaranteed interviews, hiring, salary, or future matches; personal judgment of the candidate |
 | Definition of done | Both languages; four scores; audit; **human review** before production-final |
 | Priority & review flag | now; human review = yes |
