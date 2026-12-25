@@ -17,7 +17,7 @@ Optional, non-coercive; gaps treated as normal.
 Not selected. This role has been filled. Update your profile or browse open roles that match your experience.
 
 **zh-HK**  
-未獲選。此職位已有人選。你可以更新檔案，或瀏覽其他符合經驗的職缺。
+未獲選。此職位已有人選。你可以更新檔案，或瀏覽其他符合經驗的職位空缺。
 
 **Note**  
 Specific outcome + two practical next steps. No cheer, no blame.
@@ -50,7 +50,7 @@ Limits stated; English file types retained (normal in HK UI).
 New role that matches your experience: [Title] at [Company]. View details.
 
 **zh-HK**  
-有符合你經驗的新職缺：［職位｝，［公司｝。查看詳情。
+有符合你經驗的新職位空缺：［職位｝，［公司｝。查看詳情。
 
 **Note**  
 Specific, no hype.
@@ -62,7 +62,7 @@ Primary: Browse open roles
 Secondary: Edit profile
 
 **zh-HK**  
-主要：瀏覽職缺  
+主要：瀏覽職位空缺  
 次要：編輯檔案
 
 **Note**  
