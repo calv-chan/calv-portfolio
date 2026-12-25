@@ -14,6 +14,11 @@ Real company names from any private brief stay out of every file.
 4. **How to read a case** — [`work/README.md`](work/README.md).
 5. **Cases** — [`work/lumen-route-irregular-ops/`](work/lumen-route-irregular-ops/), [`work/halden-empty-and-push/`](work/halden-empty-and-push/), and Folio Lane rejection when on `main`.
 6. **Decision log** — [`work/decision-log.md`](work/decision-log.md) for glossary and method choices.
+3. **One rubric** — look at `rubrics/` for the four anchored scorecards used in evaluation and audit.
+4. **Cases** — under `work/`:
+   - [`lumen-route-irregular-ops`](work/lumen-route-irregular-ops/) — disruption / connection at risk
+   - [`folio-lane-rejection`](work/folio-lane-rejection/) — application not selected (this change)
+   - Halden empty state + push — merge separately if not yet on `main`
 
 ## How the work is structured
 
