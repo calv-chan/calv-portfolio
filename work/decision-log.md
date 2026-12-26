@@ -4,6 +4,18 @@ Record durable choices that change source-of-truth language or process. Newest f
 
 ---
 
+## 2026-12-26 — UI chrome: Radix Themes + hard bans
+
+| Field | Entry |
+|-------|-------|
+| **Decision** | Optional UI previews use **Radix Themes** (`@radix-ui/themes`, MIT). Hard bans: no real logos, no brand fonts, no “looks like Company X.” |
+| **Reason** | Neutral, themeable chrome for string-in-context frames without ecosystem-locked licenses (e.g. Polaris) or real-brand visual cloning |
+| **Avoid** | Polaris for general portfolio; Airbnb token packs; proprietary brand typefaces; real company logos/wordmarks |
+| **Touched** | `docs/visuals/design-systems.md`, `preview/` scaffold |
+| **Does not change** | Content method in `system/`; brand voice in `brands/`; cases remain source of truth for strings |
+
+---
+
 ## 2026-12-25 — Folio Lane: open roles zh-HK term
 
 | Field | Entry |

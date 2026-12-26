@@ -18,6 +18,7 @@ Real company names from any private brief stay out of every file.
    - [`folio-lane-rejection`](work/folio-lane-rejection/) — application not selected
 6. **Visuals** — [`docs/visuals/`](docs/visuals/) (lifecycle, method vs brand, score card, side-by-side, design-system notes).
 7. **Decision log** — [`work/decision-log.md`](work/decision-log.md).
+8. **Optional string preview** — [`preview/`](preview/) (Radix Themes; run locally; not required to judge the method).
 
 ## How the work is structured
 
@@ -29,6 +30,7 @@ Real company names from any private brief stay out of every file.
 | `.cursor/skills/` | Stage skills plus **content-mode** (router) |
 | `work/` | Cases + how to read them + decision log |
 | `docs/visuals/` | Markdown/Mermaid illustrations for reviewers |
+| `preview/` | Optional Radix Themes frames for string placement (local run) |
 
 ## Skills
 
@@ -55,8 +57,9 @@ The method is reusable. The brands disagree with each other on purpose so the sa
 5. Channel-depth guidelines.
 6. Additional cases (Halden + Folio Lane).
 7. Reviewer layer.
-8. **Visual layer** (this change) — diagrams + OSS design-system notes.
+8. Visual layer (Mermaid + design-system notes).
+9. **Optional UI preview** (this change) — Radix Themes scaffold + hard bans.
 
 ---
 
-*No invented biography, client lists, metrics, or real brand names. No full product website in-repo yet.*
+*No invented biography, client lists, metrics, or real brand names. No real logos, brand fonts, or “looks like Company X.”*
